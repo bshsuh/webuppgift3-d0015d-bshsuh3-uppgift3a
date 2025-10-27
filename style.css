@@ -1,0 +1,40 @@
+
+/* Detta selectorn sättar alla texter snitt */
+* {
+    font-family: 'Candara', 'Verdana', 'sans-serif';
+}
+
+/* Detta selectorn sättar alla h elementers snitt och åsidosätter förande selectorns snitt regel eftersom denna selector läsas sist */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Arial', 'Helvetica', 'sans-serif';
+}
+
+/* Sätta bakgrund-färg till klass 'tabell1' innehåll*/
+.tabell1 {
+    background-color: #ffcccc;
+}
+
+/* Sätta bakgrund-färg till klass 'tabell2' innehåll*/
+.tabell2 {
+    background-color: #ffcc99;
+}
+
+/* Klassen 'tabell2' var specifierad med 'tabell2' för läsbarhet */
+.tabell2 .foot {
+    /* Ändra texten relativt till innehållare och undvika användning av statika enhet (px)*/
+    font-size: 0.75em;
+    /* Sätta text färg och bakgrund färg just för klass 'foot' */
+    color: #ffffff;
+    background-color: #000000;
+}
+
+/* Id 'source' som sätter texten till höger och ändrar färgen */
+#source {
+    text-align: right;
+    color: #009900;
+}
+
+/* Id 'source' som ändra bakgrundsfärg när man drar muspekaren över den */
+#source :hover {
+    background-color: #ffff99;
+}
